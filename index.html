@@ -8,35 +8,40 @@
   </head>
   <body>
     <table>
-      <colgroup>
-        <col />
-        <col style="width: 160px" />
-        <col />
-        <col />
-        <col />
-        <col />
-        <col />
-      </colgroup>
       <thead>
         <tr>
           <th scope="col">Sequence</th>
           <th scope="col">Inspection</th>
           <th scope="col">Date</th>
-          <th scope="col">Inspection section</th>
+          <th scope="col">Inspection sections</th>
           <th scope="col">Section date</th>
           <th scope="col">Section review</th>
+          <th scope="col">Inspection questions</th>
+          <th scope="col">Answered</th>
           <th scope="col">Inspection status</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>1</td>
-          <td scope="row"><a href="#">Inspection #1</a></td>
-          <td scope="row">13/06/2020</td>
-          <td><a href="#">Inspection section #21</a></td>
-          <td>04/11/2019</td>
-          <td>Good</td>
-          <td>Ongoing</td>
+          <td scope="row" rowspan="3">1</td>
+          <td scope="row" rowspan="3"><a href="#">Inspection #1</a></td>
+          <td scope="row" rowspan="3">13/06/2020</td>
+          <td scope="row" rowspan="3">
+            <a href="#">Inspection section #21</a>
+          </td>
+          <td scope="row" rowspan="3">04/11/2019</td>
+          <td scope="row" rowspan="3">Good</td>
+          <td><a href="#">Inspection question #311</a></td>
+          <td>Yes</td>
+          <td scope="row" rowspan="3">Ongoing</td>
+        </tr>
+        <tr>
+          <td><a href="#">Inspection question #312</a></td>
+          <td>No</td>
+        </tr>
+        <tr>
+          <td><a href="#">Inspection question #313</a></td>
+          <td>Yes</td>
         </tr>
 
         <tr>
@@ -48,20 +53,32 @@
           </td>
           <td scope="row" rowspan="2">22/08/2017</td>
           <td>Good</td>
+          <td><a href="#">Inspection question #311</a></td>
+          <td>Yes</td>
           <td scope="row" rowspan="2">Not started</td>
         </tr>
         <tr>
           <td>Okay</td>
+          <td><a href="#">Inspection question #315</a></td>
+          <td>No</td>
         </tr>
 
         <tr>
-          <td scope="row" rowspan="6">3</td>
-          <td scope="row" rowspan="6"><a href="#">Inspection #3</a></td>
-          <td scope="row" rowspan="6">12/03/2014</td>
-          <td><a href="#">Inspection section #23</a></td>
-          <td>15/01/2013</td>
-          <td>Good</td>
-          <td scope="row" rowspan="6">Completed</td>
+          <td scope="row" rowspan="5">3</td>
+          <td scope="row" rowspan="5"><a href="#">Inspection #3</a></td>
+          <td scope="row" rowspan="5">12/03/2014</td>
+          <td scope="row" rowspan="2">
+            <a href="#">Inspection section #23</a>
+          </td>
+          <td scope="row" rowspan="2">15/01/2013</td>
+          <td scope="row" rowspan="2">Good</td>
+          <td><a href="#">Inspection question #315</a></td>
+          <td>No</td>
+          <td scope="row" rowspan="5">Completed</td>
+        </tr>
+        <tr>
+          <td><a href="#">Inspection question #313</a></td>
+          <td>Yes</td>
         </tr>
         <tr>
           <td scope="row" rowspan="2">
@@ -69,22 +86,20 @@
           </td>
           <td scope="row" rowspan="2">30/05/2013</td>
           <td>Good</td>
+          <td><a href="#">Inspection question #311</a></td>
+          <td>Yes</td>
         </tr>
         <tr>
           <td>Okay</td>
+          <td><a href="#">Inspection question #315</a></td>
+          <td>No</td>
         </tr>
         <tr>
-          <td scope="row" rowspan="3">
-            <a href="#">Inspection section #24</a>
-          </td>
-          <td scope="row" rowspan="3">07/09/2013</td>
+          <td><a href="#">Inspection section #24</a></td>
+          <td>07/09/2013</td>
           <td>Best</td>
-        </tr>
-        <tr>
-          <td>Good</td>
-        </tr>
-        <tr>
-          <td>Okay</td>
+          <td><a href="#">Inspection question #320</a></td>
+          <td>Yes</td>
         </tr>
       </tbody>
     </table>

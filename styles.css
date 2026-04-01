@@ -7,8 +7,6 @@ table {
   font-family: sans-serif;
   font-size: 0.8rem;
   letter-spacing: 1px;
-  width: auto;
-  table-layout: auto;
 }
 
 th,
@@ -17,6 +15,6 @@ td {
   padding: 8px 10px;
 }
 
-th[scope="row"] {
+td[scope="row"] {
   vertical-align: middle;
 }
